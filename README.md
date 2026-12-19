@@ -6,6 +6,3 @@
   <a href="https://github.com/kittinan/spotify-github-profile">
     <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31dro6xu46npnmvg5vh5wmlxeikm&cover_image=false&theme=novatorem&show_offline=true&background_color=c7a493&interchange=false&profanity=false&hide_remaster=false&bar_color=cfc6b4&bar_color_cover=false">
   </a>
-</p>
-<p align="center">
-  <img src="file_000000009ce882119941adf65e153d05.png" width="120"

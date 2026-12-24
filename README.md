@@ -28,3 +28,7 @@
   </p>
  <p align="center">
   #killit #terminatepls #freedattebayo #naruto #fyp #foryoupage
+   <p align="center">
+<a href="https://sunandmoon.atabook.org/">Ata</a>
+     <p align="center">
+<a href="https://guns.lol/zaff">gnslol</a>

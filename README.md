@@ -16,10 +16,10 @@
 <table align="center">
   <tr>
     <td>
-      <img src="./portrait_photo_spinning_disc.gif" width="100">
+      <img src="./portrait_photo_spinning_disc.gif" width="130">
     </td>
     <td>
-      <img src="./building_photo_spinning_disc.gif" width="100">
+      <img src="./building_photo_spinning_disc.gif" width="130">
     </td>
   </tr>
 </table>

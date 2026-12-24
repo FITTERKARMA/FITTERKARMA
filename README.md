@@ -23,3 +23,7 @@
     </td>
   </tr>
 </table>
+ align="center">
+  <img src="IMG_20261224_083545_986~2.jpg<p" width="50%">
+<p align="center">
+  #killit #terminatepls #freedattebayo #naruto #fyp #foryoupage

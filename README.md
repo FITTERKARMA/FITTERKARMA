@@ -13,4 +13,13 @@
   <p align="center">
   <img src="https://komarev.com/ghpvc/?username=inoue&label=blanc&color=000000&style=flat" />
 </p>
-kannibalismo_di_ka_matiis.gif
+<table align="center">
+  <tr>
+    <td>
+      <img src="./portrait_photo_spinning_disc.gif" width="100">
+    </td>
+    <td>
+      <img src="./building_photo_spinning_disc.gif" width="100">
+    </td>
+  </tr>
+</table>

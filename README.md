@@ -1,10 +1,6 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=inoue&label=blanc&color=000000&style=flat" />
 </p>
-
-</p>
-<p align="center">
-  <img src="file_00000000a88482118d8970b884442257.gif" width="200">
   </p>
 <p align="center">
   <img src="./portrait_photo_spinning_disc.gif" width="100">
